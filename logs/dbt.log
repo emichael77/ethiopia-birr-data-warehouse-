@@ -1,0 +1,32 @@
+[0m10:20:55.979529 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024717F97F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002471A59CCB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002471A59DF40>]}
+
+
+============================== 10:20:55.986039 | ae3f76d6-f756-475e-8358-5592f0985475 ==============================
+[0m10:20:55.986039 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m10:20:55.988041 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ezana\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run --select stf_food_prices', 'log_path': 'logs'}
+[0m10:20:55.997362 [debug] [MainThread]: Tracking: tracking
+[0m10:20:56.000375 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\ezana\BIRR FX\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m10:20:56.003375 [debug] [MainThread]: Command `dbt run` failed at 10:20:56.003375 after 0.28 seconds
+[0m10:20:56.004372 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024717D53B60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024717F97F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002471A3EE480>]}
+[0m10:20:56.006372 [debug] [MainThread]: Flushing usage events
+[0m10:20:57.204691 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:21:14.591796 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190606EBFE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019063715040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190631EE360>]}
+
+
+============================== 10:21:14.598339 | 5c21364b-0747-4912-9ff3-641c73a0e114 ==============================
+[0m10:21:14.598339 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m10:21:14.600846 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\ezana\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --select stg_food_prices', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m10:21:14.602857 [debug] [MainThread]: Tracking: tracking
+[0m10:21:14.603856 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\ezana\BIRR FX\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m10:21:14.605857 [debug] [MainThread]: Command `dbt run` failed at 10:21:14.605857 after 0.25 seconds
+[0m10:21:14.606858 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190657FE930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019063BDBE60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190634D4FE0>]}
+[0m10:21:14.607857 [debug] [MainThread]: Flushing usage events
+[0m10:21:15.532087 [debug] [MainThread]: An error was encountered while trying to flush usage events
