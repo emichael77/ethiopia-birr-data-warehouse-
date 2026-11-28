@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw              # the name you use in SQL: source('raw', ...)
+    schema: raw            # the actual schema in PostgreSQL
+    description: "Untouched copies of API data, loaded by load/load_raw_to_postgres.py"
+    tables:
+      - name: nbe_rates
+        description: "Daily NBE official exchange rates. rate = foreign currency per 1 ETB"
+      - name: world_bank_indicators
+        description: "Yearly World Bank indicators for Ethiopia: inflation, official FX, remittances"
+      - name: food_prices
+        description: "Monthly World Bank Real-Time Food Prices index and food inflation, Ethiopia"
