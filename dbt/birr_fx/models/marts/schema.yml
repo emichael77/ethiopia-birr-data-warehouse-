@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: fct_birr_vs_food_monthly
+    description: "Monthly avg birr per USD next to the food price index, with % change since Oct 2024"
+    columns:
+      - name: month
+        data_tests:
+          - not_null
+          - unique
+      - name: avg_birr_per_usd
+        data_tests:
+          - not_null
+      - name: food_index_close
+        data_tests:
+          - not_null
