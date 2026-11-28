@@ -61,3 +61,16 @@ wb.columns=[c.replace(".", "_") for c in wb.columns]  # replace dots with unders
 
 wb.to_sql("world_bank_indicators", engine, schema="raw", if_exists="replace", index=False)
 print(f"Loaded {len(wb):,} rows into raw.world_bank_indicators")
+
+# Load food prices data
+
+files=sorted(RAW_DIR.glob("food_prices_*.json"))
+if not files:
+    raise FileNotFoundError("No food_prices_*.json in data/raw. Run extract_food_prices.py first")
+newest = files[-1]
+
+data = json.loads(newest.read_text(encoding="utf-8"))
+food= pd.DataFrame(data["data"])
+
+food.to_sql("food_prices", engine, schema="raw", if_exists="replace", index=False)
+print(f"Loaded {len(food):,} rows from {newest.name} into raw.food_prices")
