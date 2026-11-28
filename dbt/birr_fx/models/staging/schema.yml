@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: stg_nbe_rates
+    description: "Daily NBE exchange rates, one row per date per currency"
+    columns:
+      - name: rate_date
+        data_tests:
+          - not_null                 # every row must have a date
+      - name: currency_code
+        data_tests:
+          - not_null
+      - name: birr_per_foreign
+        data_tests:
+          - not_null
+
+  - name: stg_world_bank_indicators
+    description: "Yearly World Bank indicators for Ethiopia, one row per indicator per year"
+    columns:
+      - name: year
+        data_tests:
+          - not_null
+      - name: indicator_short
+        data_tests:
+          - not_null
+          - accepted_values:         # only these 3 labels are allowed
+              arguments:
+                values: ['inflation_pct', 'official_birr_per_usd', 'remittances_usd']
+
+  - name: stg_food_prices
+    description: "Monthly food price index and food inflation for Ethiopia, one row per month"
+    columns:
+      - name: price_month
+        data_tests:
+          - not_null
+          - unique                   # each month appears only once
+      - name: food_index_close
+        data_tests:
+          - not_null
